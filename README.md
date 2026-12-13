@@ -26,3 +26,33 @@ ArchitectSkillsZA/
     └── references/
         ├── drawing-types.md
         └── part-a-colours-and-scales.md
+```
+
+## Installation & Usage
+
+### Claude Code
+
+Clone the repository and copy the desired skill folder into your project or global skills directory:
+
+```bash
+git clone [https://github.com/plrcodes/ArchitectSkillsZA.git](https://github.com/plrcodes/ArchitectSkillsZA.git)
+
+# Project-level installation
+cp -r ArchitectSkillsZA/sans-drawing-standards .claude/skills/
+
+# Or global installation
+cp -r ArchitectSkillsZA/sans-drawing-standards ~/.claude/skills/
+```
+
+### AGY
+
+Clone the repository and place the `sans-drawing-standards/` folder into your AGY skills directory.
+
+### Example Prompt
+
+> *"Using ConstructCraft, set up a municipal submission Site Plan and Ground Floor layout using our A1 titleblock template. Apply SANS 10400-A colours and verify all Annex F items before export."*
+
+## Notes
+
+- **Titleblock Templates:** Keep your practice's titleblock templates in your BIM platform or a local `templates/` subfolder and reference them by name when prompting.
+- **Standards Reference:** This repository encodes workflow guidance and checklists derived from SABS 0143 (SANS 10143) and SANS 10400-A:2022. Always verify final municipal submissions against current local authority by-laws and the official SABS publications.
